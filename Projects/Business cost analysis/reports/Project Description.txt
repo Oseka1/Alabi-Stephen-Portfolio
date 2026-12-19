@@ -1,0 +1,30 @@
+Business Cost Analysis Project
+Prepared by: Alabi Stephen Oseka
+
+Tool Used: Microsoft Excel
+
+Project Type: Data Analysis Portfolio Project
+
+Project Overview
+This project analyzes business expense records to understand spending patterns across departments, expense categories, and months.
+
+Objectives
+Analyze total business expenses.
+Identify departments with the highest spending.
+Identify the most expensive expense categories.
+Examine monthly spending trends.
+Provide recommendations for better cost management.
+Tools and Techniques
+Microsoft Excel
+Data cleaning and organization
+PivotTables
+Excel charts and visualizations
+Financial calculations
+Key Findings
+The analysis identified major spending areas, differences in departmental expenses, and monthly spending patterns.
+
+Recommendation
+Management should regularly monitor operational expenses, review material purchasing costs, and identify opportunities to reduce unnecessary spending.
+
+Data Note
+This project uses simulated business expense data created for educational and portfolio demonstration purposes. It does not represent actual company financial records.

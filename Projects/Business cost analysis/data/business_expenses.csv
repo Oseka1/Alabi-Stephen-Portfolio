@@ -1,0 +1,21 @@
+Date,Department,Category,Description,Amount,Payment_Method
+1/5/2026,Operations,Transport,Delivery expenses,45000,Transfer
+1/8/2026,Marketing,Advertising,Social media promotion,85000,Transfer
+1/12/2026,Administration,Utilities,Electricity bill,32000,Cash
+1/15/2026,Operations,Materials,Raw materials purchase,150000,Transfer
+1/19/2026,Marketing,Advertising,Online campaign,65000,Card
+2/3/2026,Operations,Transport,Vehicle fuel,55000,Cash
+2/7/2026,Administration,Utilities,Internet subscription,25000,Transfer
+2/11/2026,Operations,Materials,Production supplies,180000,Transfer
+2/16/2026,Marketing,Advertising,Product promotion,95000,Card
+2/20/2026,Administration,Maintenance,Office repairs,40000,Cash
+3/4/2026,Operations,Transport,Logistics expenses,70000,Transfer
+3/8/2026,Marketing,Advertising,Digital advertising,110000,Card
+3/12/2026,Administration,Utilities,Water and electricity,38000,Cash
+3/17/2026,Operations,Materials,Raw materials purchase,210000,Transfer
+3/21/2026,Administration,Maintenance,Equipment servicing,60000,Transfer
+4/2/2026,Operations,Transport,Delivery expenses,62000,Cash
+4/6/2026,Marketing,Advertising,Social media campaign,120000,Transfer
+4/10/2026,Administration,Utilities,Internet subscription,25000,Card
+4/14/2026,Operations,Materials,Production supplies,175000,Transfer
+4/19/2026,Administration,Maintenance,Office repairs,45000,Cash
